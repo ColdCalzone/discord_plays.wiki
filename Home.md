@@ -9,6 +9,10 @@ Actions are defined very simply like this:
 ### `<action name>:`
 The action name can be anything, it can even have spaces
 ___
+You can call actions in other actions, like this:
+### `<action name>`
+
+___
 Actions have a few very simple instructions:
 ### `move <direction> <distance>`
 Move the mouse cursor in the specified direction the specified distance \
