@@ -11,7 +11,7 @@ The action name can be anything, it can even have spaces
 ___
 You can call actions in other actions, like this:
 ### `<action name>`
-
+This will fully run the action until it hits `end`, where it will return to where the orignal action was.
 ___
 Actions have a few very simple instructions:
 ### `move <direction> <distance>`
